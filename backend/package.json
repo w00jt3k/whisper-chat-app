@@ -5,8 +5,8 @@
   "private": true,
   "scripts": {
     "dev": "tsx watch index.ts",
-    "start": "node index.ts",
-    "build": "node install"
+    "start": "tsx index.ts",
+    "build": "npm install"
   },
   "devDependencies": {
     "@types/bun": "latest"
